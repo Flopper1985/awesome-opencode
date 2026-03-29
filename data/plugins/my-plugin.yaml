@@ -1,0 +1,10 @@
+name: awesome-opencode
+repo: https://github.com/Flopper1985/awesome-opencode
+tagline: vl muss ich hier was umschreiben?
+description: Longer description explaining what it does and why it's useful.
+This would be placed in one of these directories:
+- data/plugins/ - OpenCode plugins and extensions
+- data/themes/ - Color schemes and visual themes  
+- data/agents/ - AI agents and subagents
+- data/projects/ - Tools, GUIs, integrations, and utilities
+- data/resources/ - Guides, templates, and configurations
